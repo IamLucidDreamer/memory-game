@@ -1,0 +1,67 @@
+.controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 600px;
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  background-color: var(--secondary);
+  border-radius: var(--radius);
+  color: var(--secondary-foreground);
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  opacity: 0.8;
+}
+
+.value {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.actions {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.resetBtn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius);
+  font-weight: 600;
+  transition: transform 0.1s, opacity 0.2s;
+}
+
+.resetBtn:hover {
+  opacity: 0.9;
+}
+
+.resetBtn:active {
+  transform: scale(0.98);
+}
+
+.btnText {
+  display: none;
+}
+
+@media (min-width: 640px) {
+  .btnText {
+    display: inline;
+  }
+}
